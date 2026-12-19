@@ -4,7 +4,7 @@
 
 **Multilingual AI prompt tag library for Android**
 
-![Platform](https://img.shields.io/badge/Platform-Android-3DDC84?logo=android&logoColor=white) ![Version](https://img.shields.io/badge/Version-4.5.0-2f6fed) ![UI%20Languages](https://img.shields.io/badge/UI%20Languages-8-8e44ad) ![Tags](https://img.shields.io/badge/Built--in%20Tags-13%2C288-e67e22) ![License](https://img.shields.io/badge/License-GPL--3.0-success) ![Offline](https://img.shields.io/badge/Offline-Ready-6c757d)
+![Platform](https://img.shields.io/badge/Platform-Android-3DDC84?logo=android&logoColor=white)  ![UI%20Languages](https://img.shields.io/badge/UI%20Languages-8-8e44ad) ![Tags](https://img.shields.io/badge/Built--in%20Tags-13%2C288-e67e22) ![License](https://img.shields.io/badge/License-GPL--3.0-success) ![Offline](https://img.shields.io/badge/Offline-Ready-6c757d)
 
 [English](#english) · [简体中文](#简体中文) · [繁體中文](#繁體中文) · [日本語](#日本語) · [한국어](#한국어) · [Français](#français) · [Русский](#русский) · [Español](#español)
 
